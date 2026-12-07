@@ -63,9 +63,9 @@ Stop it if it is a stale broker (`docker compose -f dev/docker-compose.yml
 down`, or `kill <pid>` for a host Mosquitto; on a packaged Mosquitto,
 `sudo systemctl stop mosquitto`). To run the development broker on other ports
 instead, change the two `listener` lines in `dev/mosquitto/mosquitto.conf`,
-for example to `18830` and `90010`, and in `dev/docker-compose.yml` change
+for example to `18830` and `19001`, and in `dev/docker-compose.yml` change
 only the host side of the two published ports (`"18830:1883"` and
-`"90010:9001"`: the container still listens on 1883/9001). The Python tools
+`"19001:9001"`: the container still listens on 1883/9001). The Python tools
 then need `--broker HOST:PORT` (or `--host`/`--port`, for example
 `openmind-sandbox bridge --host localhost --port 18830`), and browser tools
 the new WebSocket URL (below).
